@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Persnal protfolio</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <nav class="navbar">
+        <a href="#" class="logo">protfolio</a>
+        <ul>
+            <li class=""><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#skill">Skill</a></li>
+            <li><a href="#project">Project</a></li>
+            <li class=""><a href="#Contact">Contact</a></li>
+        </ul>
+
+    </nav>
+    <section class="Home">
+        <div class="Home-info">
+            <h1>Mohammed sabeer</h1>
+            <h2>I'm a<span> developer</span></h2>
+            <br>
+            <p>“I’m a passionate web developer who loves turning ideas into interactive websites.”
+
+“A curious learner and problem-solver, building creative and user-friendly web solutions.”
+
+“I enjoy coding, designing, and bringing digital projects to life with clean and modern web development.”
+
+“An enthusiastic developer focused on learning, growing, and creating impactful web experiences.”
+                </p>
+            <div class="btn-sci">
+                <a href="#" class="btn">Dowload cv</a>
+                <div class="sci">
+                    <a href="https://www.linkedin.com/in/mohammed-sabeer-k-02416437a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app"><img src="linkedin.png.png" alt="" sizes="10px" srcset=""></a>
+                    <a href="https://youtube.com/@sabeersabeer-b3w?feature=shared"><img src="youtube.png.png" alt="" sizes="10px" srcset=""></a>
+                    
+                    <!-- <a href="#"></a> -->
+                </div>
+            </div>
+        </div>
+
+        <div class="Home-img">
+            <div class="img-box" >
+                <div class="img-item" style="background-color:#1f242d;" >
+
+                    <img src="mypic.png.png" alt="">
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!------SKILL SECTION------>
+
+    <div class="row" id="skill">
+
+        <div class="card">
+            <img src="https://freepnglogo.com/images/all_img/html-020c.png" alt="HTML Logo">
+            <div class="title">HTML</div>
+            <div class="desc">Used to structure web pages.</div>
+        </div>
+
+        <div class="card">
+            <img src="css.png" alt="CSS Logo">
+            <div class="title">CSS</div>
+            <div class="desc">Used to style web pages.</div>
+        </div>
+
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png" alt="JS Logo">
+            <div class="title">JavaScript</div>
+            <div class="desc">Used to make web pages interactive.</div>
+        </div>
+    </div>
+
+
+
+ <div class="my-project" id="project">
+  <h2>My Projects</h2>
+  <div class="project-row">
+    <div class="project-card">
+      <img src="Screenshot 2025-09-10 085122.png" alt="Project 1">
+      <p>Project 1</p>
+    </div>
+    <div class="project-card">
+      <img src="Screenshot 2025-09-10 085150.png" alt="Project 2">
+      <p>Project 2</p>
+    </div>
+    <div class="project-card">
+      <img src="Screenshot 2025-09-10 085122.png" alt="Project 3">
+      <p>Project 3</p>
+    </div>
+  </div>
+</div>
+
+  <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact Me</h2>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>sabeerrr32kfs@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>+123 456 7890</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Location</h3>
+                            <p>Calicut, India</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" placeholder="Your Name">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" placeholder="Your Email">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" placeholder="Your Message"></textarea>
+                        </div>
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+ <script>
+        // Mobile Menu Toggle
+        const hamburger = document.querySelector('.hamburger');
+        const navLinks = document.querySelector('.nav-links');
+
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            
+            // Change icon when menu is open/closed
+            const icon = hamburger.querySelector('i');
+            if (navLinks.classList.contains('active')) {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+            } else {
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            }
+        });
+
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                const icon = hamburger.querySelector('i');
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            });
+        });
+    </script>
+</body>
+
+</html>

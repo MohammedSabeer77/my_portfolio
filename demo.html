@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Portfolio</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Icons -->
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/a2e0e6ad65.js" crossorigin="anonymous"></script>
+
+  <style>
+    body {
+      background: #1f242d;
+      color: white;
+      font-family: 'Poppins', sans-serif;
+      padding-top: 70px; /* navbar space */
+    }
+
+    h1,
+    h2,
+    h3 {
+      font-weight: 700;
+    }
+
+    .btn-custom {
+      background: #7cf03d;
+      border: 2px solid #7cf03d;
+      border-radius: 40px;
+      color: #1f242d;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .btn-custom:hover {
+      background: transparent;
+      color: #7cf03d;
+    }
+
+    .hero-img {
+      width: 250px;
+      height: 250px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #7cf03d;
+      box-shadow: 0 0 15px #7cf03d;
+    }
+
+    .card img {
+      height: 80px;
+      width: 80px;
+      object-fit: contain;
+    }
+
+    .project-card img {
+      border-radius: 8px;
+      margin-bottom: 10px;
+      width: 100%;
+    }
+
+    .contact {
+      background: #f9f9f9;
+      color: #333;
+      border-radius: 12px;
+      padding: 60px 20px;
+      margin-top: 50px;
+    }
+
+    .contact h2 {
+      color: #1f242d;
+      font-weight: 700;
+    }
+
+    .contact-item {
+      background: #fff;
+      padding: 15px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+      margin-bottom: 20px;
+    }
+
+    .contact-item i {
+      font-size: 26px;
+      color: #007bff;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #ccc;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Portfolio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skill">Skill</a></li>
+          <li class="nav-item"><a class="nav-link" href="#project">Project</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="container text-center py-5" id="about">
+    <img src="mypic.png.png" alt="Profile" class="hero-img mb-3">
+    <h1>Mohammed Sabeer</h1>
+    <h2>I'm a <span class="text-success">Developer</span></h2>
+    <p class="mt-3">
+      I'm a passionate web developer who loves turning ideas into interactive websites.<br>
+      A curious learner and problem-solver, building creative and user-friendly web solutions.<br>
+      I enjoy coding, designing, and bringing digital projects to life with clean and modern development.
+    </p>
+    <a href="#" class="btn btn-custom mt-3">Download CV</a>
+    <div class="mt-3">
+      <a href="https://www.linkedin.com/in/mohammed-sabeer-k-02416437a" target="_blank">
+        <img src="linkedin.png.png" width="40">
+      </a>
+      <a href="https://youtube.com/@sabeersabeer-b3w" target="_blank" class="ms-3">
+        <img src="youtube.png.png" width="40">
+      </a>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="container my-5" id="skill">
+    <h2 class="text-center mb-4">My Skills</h2>
+    <div class="row text-center">
+      <div class="col-md-4 mb-4">
+        <div class="card p-4 shadow-sm">
+          <img src="https://freepnglogo.com/images/all_img/html-020c.png" alt="HTML">
+          <h5 class="mt-3">HTML</h5>
+          <p>Used to structure web pages.</p>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="card p-4 shadow-sm">
+          <img src="css.png" alt="CSS">
+          <h5 class="mt-3">CSS</h5>
+          <p>Used to style web pages.</p>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="card p-4 shadow-sm">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png" alt="JavaScript">
+          <h5 class="mt-3">JavaScript</h5>
+          <p>Used to make web pages interactive.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="container my-5" id="project">
+    <h2 class="text-center mb-4">My Projects</h2>
+    <div class="row">
+      <div class="col-md-4 mb-4">
+        <div class="project-card p-3 shadow-sm bg-white text-dark rounded">
+          <img src="Screenshot 2025-09-10 085122.png" alt="Project 1">
+          <p class="fw-semibold">Project 1</p>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="project-card p-3 shadow-sm bg-white text-dark rounded">
+          <img src="Screenshot 2025-09-10 085150.png" alt="Project 2">
+          <p class="fw-semibold">Project 2</p>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="project-card p-3 shadow-sm bg-white text-dark rounded">
+          <img src="Screenshot 2025-09-10 085122.png" alt="Project 3">
+          <p class="fw-semibold">Project 3</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="container contact" id="contact">
+    <h2 class="text-center mb-4">Contact Me</h2>
+    <div class="row g-4">
+      <div class="col-md-5">
+        <div class="contact-item"><i class="fas fa-envelope"></i>
+          <div>
+            <h5>Email</h5>
+            <p>sabeerrr32kfs@gmail.com</p>
+          </div>
+        </div>
+        <div class="contact-item"><i class="fas fa-phone"></i>
+          <div>
+            <h5>Phone</h5>
+            <p>+123 456 7890</p>
+          </div>
+        </div>
+        <div class="contact-item"><i class="fas fa-map-marker-alt"></i>
+          <div>
+            <h5>Location</h5>
+            <p>Calicut, India</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-7">
+        <form class="bg-white p-4 rounded shadow-sm">
+          <div class="mb-3">
+            <label for="name" class="form-label fw-semibold">Name</label>
+            <input type="text" id="name" class="form-control" placeholder="Your Name">
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label fw-semibold">Email</label>
+            <input type="email" id="email" class="form-control" placeholder="Your Email">
+          </div>
+          <div class="mb-3">
+            <label for="message" class="form-label fw-semibold">Message</label>
+            <textarea id="message" rows="4" class="form-control" placeholder="Your Message"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary px-4">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="mt-5">
+    <p>© 2025 Mohammed Sabeer. All Rights Reserved.</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
